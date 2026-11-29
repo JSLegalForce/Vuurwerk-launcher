@@ -13,4 +13,4 @@ Bestanden: `index.html` (alles in één bestand), `README.md`.
 Live launcher: https://jslegalforce.github.io/Vuurwerk-launcher/
 Live cursus: https://jslegalforce.github.io/Vuurwerk/
 
-Let op: de juridische peildatum op de launcher (nu 12 oktober 2026) staat los van de cursus. Pas die hier ook aan als de peildatum van de cursus verandert.
+Let op: de juridische peildatum op de launcher (nu 29 november 2026) staat los van de cursus. Pas die hier ook aan als de peildatum van de cursus verandert.
